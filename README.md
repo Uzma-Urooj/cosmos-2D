@@ -59,6 +59,19 @@ This mimics real-world proximity-based communication.
 
 ---
 
+## Demo Explanation
+
+This project demonstrates:
+
+1. Users moving using keyboard controls (WASD / Arrow keys)
+2. Multiple users visible in real-time across different tabs
+3. Color change based on proximity (green when near, yellow when far)
+4. Chat input gets enabled when users are close
+5. Messages can only be sent when users are nearby
+6. Chat input gets disabled again when users move away
+
+```
+
 ## Project Structure
 
 ```
